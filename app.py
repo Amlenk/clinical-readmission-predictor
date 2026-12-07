@@ -378,7 +378,9 @@ with right:
                 ax.text(v + (span * 0.03 if v >= 0 else -span * 0.03), y, f"{v:+.1f} pp",
                         va="center", ha="left" if v >= 0 else "right", color="#E2E8F0", fontsize=10)
             ax.axvline(0, color="#64748B", linewidth=1)
-            ax.set_xlim(-span * 1.35, span * 1.35)
+            lo, hi = min(vals.min(), 0.0), max(vals.max(), 0.0)
+            pad = (hi - lo) * 0.3 or 0.5
+            ax.set_xlim(lo - (pad if lo < 0 else pad * 0.15), hi + (pad if hi > 0 else pad * 0.15))
             ax.set_xlabel("Change in readmission risk (percentage points)", color="#CBD5E1")
             ax.tick_params(colors="#E2E8F0", labelsize=10)
             for side in ("top", "right", "left"):
