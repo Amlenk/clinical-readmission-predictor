@@ -1,7 +1,8 @@
-# Upgraded Research Report: Predictive Analytics for Reducing Patient Readmission Rates in the Healthcare Sector
+# Predictive Analytics for Reducing Patient Readmission Rates in the Healthcare Sector
 
-**Author:** Aman Lenka (Student ID: X23176351)
-**Program:** MSc Data Analytics, Winter Submission
+**Author:** Aman Lenka · MSc Data Analytics thesis, National College of Ireland
+
+**Live app:** https://readmission-risk-aman.streamlit.app/
 
 ---
 
